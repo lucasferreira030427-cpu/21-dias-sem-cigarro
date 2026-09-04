@@ -221,4 +221,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     updateTimer();
     setInterval(updateTimer, 1000);
+
+    // 13. Meta Pixel: Rastreamento de InitiateCheckout nos botões de compra
+    const checkoutButtons = document.querySelectorAll('a[href*="cakto.com.br"]');
+    checkoutButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            if (typeof fbq === 'function') {
+                fbq('track', 'InitiateCheckout');
+            }
+        });
+    });
 });
