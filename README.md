@@ -27,7 +27,7 @@ Projeto completo do infoproduto de alta conversão para cessação do tabagismo 
 
 ## 🛒 Checkout & Ofertas (Cakto)
 
-- **Plano Básico (R$ 29,90):** [https://pay.cakto.com.br/5uc8s32](https://pay.cakto.com.br/5uc8s32)
+- **Plano Básico (R$ 29,90):** [https://pay.cakto.com.br/5cim3tb](https://pay.cakto.com.br/5cim3tb)
 - **Plano Completo (R$ 39,90) ⭐:** [https://pay.cakto.com.br/ekr32gv](https://pay.cakto.com.br/ekr32gv)
 - **Plano VIP (R$ 49,90):** [https://pay.cakto.com.br/mif79qn](https://pay.cakto.com.br/mif79qn)
 - **Order Bump (R$ 14,90):** Gatilhos do Vício (ativo no checkout)
