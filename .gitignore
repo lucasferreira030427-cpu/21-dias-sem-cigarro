@@ -10,3 +10,7 @@ desktop.ini
 # Logs & temp
 *.log
 scratch/
+
+.vercel
+.vercel/
+landing-page/.vercel

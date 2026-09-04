@@ -26,22 +26,6 @@ body {
     line-height: 1.6;
 }
 
-/* CURSOR CUSTOMIZADO (DESKTOP) */
-.cursor {
-    width: 20px;
-    height: 20px;
-    border: 2px solid var(--red-primary);
-    border-radius: 50%;
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    transform: translate(-50%, -50%);
-    transition: width 0.2s, height 0.2s, background-color 0.2s;
-}
-@media (max-width: 768px) {
-    .cursor { display: none; }
-}
-
 /* PROGRESS BAR */
 .progress-bar {
     position: fixed;
@@ -354,7 +338,20 @@ body {
     color: #2ecc71;
     font-weight: bold;
 }
+.includes-visual { position: relative; display: inline-block; }
 .ebook-mockup-wrap.small .ebook-img { width: 150px; }
+.bonus-mockup {
+    position: absolute;
+    bottom: -10px;
+    right: -10px;
+    background: var(--red-primary);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
 .value-highlight {
     text-align: center;
     font-size: 1.2rem;

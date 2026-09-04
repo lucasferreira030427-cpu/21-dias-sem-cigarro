@@ -111,18 +111,20 @@ document.addEventListener("DOMContentLoaded", () => {
         ease: "none"
     });
 
-    gsap.utils.toArray(".timeline-item").forEach((item, i) => {
-        gsap.to(item, {
-            scrollTrigger: {
-                trigger: item,
-                start: "top 75%",
-            },
-            x: 0,
-            opacity: 1,
-            duration: 0.6,
-            ease: "back.out(1.5)"
+    if (window.innerWidth > 768) {
+        gsap.utils.toArray(".timeline-item").forEach((item) => {
+            gsap.to(item, {
+                scrollTrigger: {
+                    trigger: item,
+                    start: "top 75%",
+                },
+                x: 0,
+                opacity: 1,
+                duration: 0.6,
+                ease: "back.out(1.5)"
+            });
         });
-    });
+    }
 
     // 8. Seção de Benefícios (Stagger)
     gsap.to(".benefit-card", {
@@ -173,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
             const isActive = header.classList.contains('active');
             
             // Fechar todos
-            document.querySelectorAll('.accordion-header').forEach(h => {
+            accordionHeaders.forEach(h => {
                 h.classList.remove('active');
                 h.nextElementSibling.style.maxHeight = null;
             });
@@ -198,7 +200,7 @@ document.addEventListener("DOMContentLoaded", () => {
         countDownDate = parseInt(countDownDate);
     }
 
-    const timerInterval = setInterval(() => {
+    const updateTimer = () => {
         const now = new Date().getTime();
         const distance = countDownDate - now;
 
@@ -215,30 +217,8 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("hours").textContent = hours.toString().padStart(2, '0');
         document.getElementById("minutes").textContent = minutes.toString().padStart(2, '0');
         document.getElementById("seconds").textContent = seconds.toString().padStart(2, '0');
-    }, 1000);
+    };
 
-    // 13. Cursor Customizado (Desktop)
-    if (window.matchMedia("(min-width: 769px)").matches) {
-        const cursor = document.querySelector('.cursor');
-        
-        document.addEventListener('mousemove', e => {
-            cursor.style.left = e.clientX + 'px';
-            cursor.style.top = e.clientY + 'px';
-        });
-
-        // Efeito de hover nos links e botões
-        const interactives = document.querySelectorAll('a, button');
-        interactives.forEach(el => {
-            el.addEventListener('mouseenter', () => {
-                cursor.style.width = '40px';
-                cursor.style.height = '40px';
-                cursor.style.backgroundColor = 'rgba(192, 57, 43, 0.2)';
-            });
-            el.addEventListener('mouseleave', () => {
-                cursor.style.width = '20px';
-                cursor.style.height = '20px';
-                cursor.style.backgroundColor = 'transparent';
-            });
-        });
-    }
+    updateTimer();
+    setInterval(updateTimer, 1000);
 });
