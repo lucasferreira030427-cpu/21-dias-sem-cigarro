@@ -20,6 +20,18 @@
     {
       "source": "/index.html",
       "destination": "/landing-page/index.html"
+    },
+    {
+      "source": "/quiz",
+      "destination": "/landing-page/quiz.html"
+    },
+    {
+      "source": "/quiz/",
+      "destination": "/landing-page/quiz.html"
+    },
+    {
+      "source": "/quiz.html",
+      "destination": "/landing-page/quiz.html"
     }
   ],
   "headers": [

@@ -1,5 +1,15 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/quiz",
+      "destination": "/quiz.html"
+    },
+    {
+      "source": "/quiz/",
+      "destination": "/quiz.html"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Quiz — 21 Dias para Parar de Fumar | Descubra seu plano personalizado</title>
+<meta name="description" content="Responda 9 perguntas e receba seu plano personalizado de 21 dias para parar de fumar, com seu nível de dependência, seus gatilhos e quanto você vai economizar." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,600;0,700;0,800;0,900;1,600&family=Archivo+Expanded:wght@700;800&display=swap" rel="stylesheet">
+<!-- Meta Pixel (MLP) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '342064430139632');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=342064430139632&ev=PageView&noscript=1" alt="" /></noscript>
+<!-- End Meta Pixel -->
+<style>
+:root{
+  --bg:#f8f6f6; --bg2:#efe9e9; --surface:#ffffff; --surface2:#faf5f5;
+  --ink:#0f0f0f; --muted:#6e6666; --line:#e6dddd;
+  --green:#c8102e; --green-dark:#9e0b23; --green-soft:#fdebec;
+  --amber:#141414; --amber-soft:#fbe9ea;
+  --dark:#0a0a0a; --dark2:#161616;
+  --red:#c8102e;
+  --radius:20px; --radius-sm:14px;
+  --shadow:0 18px 50px rgba(10,10,10,.14);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0a0a0a; --bg2:#111111; --surface:#171717; --surface2:#1e1a1a;
+    --ink:#f5f0f0; --muted:#b8aeae; --line:#2e2626;
+    --green:#e63946; --green-dark:#ff5a6a; --green-soft:#2d1215;
+    --amber:#f5f0f0; --amber-soft:#2a1517;
+    --shadow:0 18px 50px rgba(0,0,0,.55);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Archivo',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer;min-height:48px}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 56px}
+
+/* Top bar */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar-in{max-width:760px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.02em;font-size:15px;line-height:1.1}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--dark);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900;flex:none;border:2px solid var(--green)}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+.top-pill{font-size:12px;font-weight:700;background:var(--surface);border:1px solid var(--line);padding:8px 11px;border-radius:999px;white-space:nowrap}
+
+/* Progress */
+.progress-wrap{max-width:760px;margin:0 auto;padding:14px 18px 0;display:none}
+.progress-wrap.show{display:block}
+.progress-meta{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:8px}
+.progress-track{height:9px;background:var(--line);border-radius:999px;overflow:hidden}
+.progress-fill{height:100%;width:0%;background:linear-gradient(90deg,#7a0a1d,var(--green),#ff2e42);border-radius:999px;transition:width .45s ease}
+
+/* Hero / Intro */
+.hero{padding:28px 0 8px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:#fff;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;background:#ff2e42;border-radius:50%;display:inline-block;box-shadow:0 0 0 4px rgba(255,46,66,.25)}
+.hero h1{font-size:clamp(34px,7.2vw,58px);line-height:.96;letter-spacing:-.035em;font-weight:900;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--green);box-decoration-break:clone}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--amber-soft) 62%);padding:0 2px}
+.hero p.lead{font-size:18px;line-height:1.55;color:var(--muted);margin:0 0 18px;max-width:620px}
+.hero p.lead strong{color:var(--ink)}
+.hero-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:11px}
+.checklist li{display:flex;gap:11px;align-items:flex-start;font-size:15px;font-weight:600}
+.check{width:24px;height:24px;border-radius:50%;background:var(--green-soft);color:var(--green-dark);display:grid;place-items:center;flex:none;font-size:13px;font-weight:900;margin-top:1px}
+@media(prefers-color-scheme:dark){.check{color:#ff8a94}}
+.cta{width:100%;border:0;border-radius:16px;background:var(--green);color:#fff;font-weight:900;font-size:17px;padding:17px 18px;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 12px 28px rgba(200,16,46,.30);transition:.2s}
+.cta:hover{background:var(--green-dark);transform:translateY(-1px)}
+.cta:active{transform:translateY(0)}
+.cta.secondary{background:var(--ink);color:var(--bg)}
+.micro{font-size:12.5px;color:var(--muted);text-align:center;margin-top:11px;line-height:1.5}
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 12px;text-align:center}
+.stat b{font-size:20px;letter-spacing:-.03em;display:block;line-height:1}
+.stat span{font-size:11.5px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em;display:block;margin-top:6px;line-height:1.3}
+.how{margin-top:22px;background:var(--dark);color:#f7f2f2;border-radius:var(--radius);padding:22px 20px}
+.how h3{margin:0 0 6px;font-size:19px;letter-spacing:-.02em}
+.how p{margin:0;color:#cfc4c4;font-size:14.5px}
+.how-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:16px}
+@media(max-width:600px){.how-grid{grid-template-columns:1fr}.stats-row{grid-template-columns:repeat(3,1fr)}}
+.how-item{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px}
+.how-item b{font-size:22px;color:#ff4757;display:block}
+.how-item span{font-size:13.5px;font-weight:600;line-height:1.4;display:block;margin-top:4px}
+
+/* Quiz */
+.quiz-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 20px 20px;margin-top:18px;display:none}
+.quiz-card.show{display:block;animation:fadeIn .35s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.quiz-card.show{animation:none}.progress-fill{transition:none}}
+.q-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.q-title{font-size:clamp(23px,5vw,30px);line-height:1.12;letter-spacing:-.025em;font-weight:900;margin:0 0 8px}
+.q-sub{color:var(--muted);font-size:15px;margin:0 0 18px}
+.options{display:grid;gap:10px}
+.option{width:100%;text-align:left;background:var(--surface2);border:2px solid var(--line);border-radius:16px;padding:16px 15px;display:flex;align-items:center;gap:13px;font-size:16px;font-weight:700;line-height:1.35;min-height:58px;transition:.15s;color:var(--ink)}
+.option:hover{border-color:var(--green)}
+.option.selected{border-color:var(--green);background:var(--green-soft)}
+.option .dot{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;background:var(--surface)}
+.option.selected .dot{background:var(--green);border-color:var(--green);color:#fff}
+.option .dot::after{content:"";width:8px;height:8px;border-radius:50%;background:transparent}
+.option.selected .dot::after{background:#fff}
+.option .emoji{font-size:20px;flex:none}
+.quiz-nav{display:flex;gap:10px;margin-top:18px;align-items:center}
+.btn-back{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:800;padding:0 16px;border-radius:12px;min-height:48px}
+.btn-next{flex:1;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:900;font-size:16px;padding:14px}
+.btn-next:disabled{opacity:.35;cursor:not-allowed}
+.name-input{width:100%;padding:16px;border:2px solid var(--line);border-radius:14px;font-size:17px;font-family:inherit;background:var(--surface2);color:var(--ink);min-height:56px}
+.name-input:focus{outline:none;border-color:var(--green)}
+
+/* Analysis */
+.analysis{display:none;text-align:center;padding:34px 20px}
+.analysis.show{display:block}
+.spinner{width:72px;height:72px;border-radius:50%;border:6px solid var(--line);border-top-color:var(--green);margin:0 auto 20px;animation:spin 0.9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.spinner{animation-duration:2.5s}}
+.analysis h2{font-size:26px;letter-spacing:-.02em;margin:0 0 8px}
+.analysis-steps{list-style:none;padding:0;margin:20px auto 0;max-width:420px;text-align:left;display:grid;gap:12px}
+.analysis-steps li{display:flex;gap:11px;align-items:center;font-weight:700;color:var(--muted);opacity:.45;transition:.3s}
+.analysis-steps li.done{color:var(--ink);opacity:1}
+.analysis-steps li .st-ico{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;flex:none;font-size:13px}
+.analysis-steps li.done .st-ico{background:var(--green);border-color:var(--green);color:#fff}
+
+/* Result */
+.result{display:none;margin-top:18px}
+.result.show{display:block;animation:fadeIn .4s ease}
+.result-hero{background:var(--dark);color:#fff;border-radius:var(--radius);padding:26px 22px;position:relative;overflow:hidden}
+.result-hero::after{content:"21";position:absolute;right:-8px;top:-28px;font-size:150px;font-weight:900;color:rgba(255,255,255,.06);letter-spacing:-.05em;line-height:1}
+.result-hero .tag{display:inline-block;background:#ffffff;color:#0a0a0a;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.result-hero h2{font-size:clamp(26px,6vw,36px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 10px;max-width:520px}
+.result-hero p{color:#d8cece;margin:0;max-width:560px;font-size:15.5px}
+.level-bar{margin-top:18px;background:rgba(255,255,255,.14);border-radius:999px;height:12px;overflow:hidden;max-width:520px}
+.level-fill{height:100%;background:linear-gradient(90deg,#4a4a4a,#c8102e,#ff2e42);border-radius:999px}
+.level-labels{display:flex;justify-content:space-between;max-width:520px;font-size:11px;font-weight:700;color:#c9bcbc;margin-top:7px;text-transform:uppercase;letter-spacing:.05em}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+@media(max-width:600px){.result-grid{grid-template-columns:1fr 1fr}.result-grid .r-card:last-child{grid-column:span 2}}
+.r-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.r-card b{font-size:24px;letter-spacing:-.03em;display:block;line-height:1}
+.r-card span{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.05em;display:block;margin-top:6px}
+.r-card p{font-size:13px;color:var(--muted);margin:7px 0 0}
+.section{margin-top:26px}
+.section h3{font-size:22px;letter-spacing:-.025em;margin:0 0 6px;line-height:1.15}
+.section>p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.timeline{display:grid;gap:12px}
+.tl-item{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.tl-num{width:52px;height:52px;border-radius:14px;background:var(--dark);color:#fff;display:grid;place-items:center;flex:none;text-align:center;line-height:1}
+.tl-num b{font-size:16px;display:block}.tl-num span{font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:#ff6b78;font-weight:800}
+.tl-item h4{margin:2px 0 5px;font-size:16px}
+.tl-item p{margin:0;color:var(--muted);font-size:14px}
+.trigger-tags{display:flex;flex-wrap:wrap;gap:8px}
+.trigger-tags span{background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 35%,transparent);padding:9px 12px;border-radius:999px;font-size:13.5px;font-weight:700}
+
+/* Pricing */
+.pricing{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+@media(max-width:640px){.pricing{grid-template-columns:1fr}}
+.price-card{background:var(--surface);border:2px solid var(--line);border-radius:20px;padding:22px 20px;position:relative;display:flex;flex-direction:column}
+.price-card.featured{border-color:var(--green);box-shadow:var(--shadow)}
+.badge-pop{position:absolute;top:-13px;left:20px;background:var(--green);color:#fff;font-size:11px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+.price-card h4{margin:4px 0 4px;font-size:18px}
+.price-card .desc{font-size:13.5px;color:var(--muted);margin:0 0 14px}
+.price{font-size:38px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.price small{font-size:14px;font-weight:700;color:var(--muted);letter-spacing:0}
+.install{font-size:13px;font-weight:700;color:var(--green-dark);margin-top:6px}
+@media(prefers-color-scheme:dark){.install{color:#ff8a94}}
+.price-card ul{list-style:none;padding:0;margin:16px 0 18px;display:grid;gap:9px;flex:1}
+.price-card ul li{display:flex;gap:9px;font-size:14px;font-weight:600;align-items:flex-start}
+.price-card ul li::before{content:"✓";color:var(--green);font-weight:900;flex:none}
+.buy{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:16px;padding:16px;border-radius:14px;background:var(--surface2);border:2px solid var(--ink);color:var(--ink);min-height:52px}
+.price-card.featured .buy{background:var(--green);border-color:var(--green);color:#fff}
+.bump{margin-top:14px;border:2px dashed color-mix(in srgb,var(--amber) 65%,transparent);background:var(--amber-soft);border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+.bump b{font-size:15px}.bump p{margin:3px 0 0;font-size:13.5px;color:var(--muted)}
+.bump .bump-price{margin-left:auto;font-weight:900;font-size:18px;white-space:nowrap}
+.guarantee{display:flex;gap:13px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}
+.guarantee p{margin:0;font-size:14px;color:var(--muted)}.guarantee b{color:var(--ink)}
+
+/* FAQ */
+.faq{display:grid;gap:10px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 16px}
+.faq summary{font-weight:800;font-size:15.5px;padding:14px 0;cursor:pointer;min-height:48px;display:flex;align-items:center}
+.faq details p{color:var(--muted);font-size:14.5px;margin:0 0 16px}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:12.5px;line-height:1.6}
+.restart{background:none;border:none;color:var(--muted);font-weight:700;text-decoration:underline;padding:12px;min-height:44px}
+.hidden{display:none !important}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand"><div class="brand-mark">21</div><div>21 Dias para<br>Parar de Fumar<small>Quiz • Plano personalizado</small></div></div>
+    <div class="top-pill">⏱ Leva ~2 min</div>
+  </div>
+</header>
+
+<div class="progress-wrap" id="progressWrap" aria-hidden="true">
+  <div class="progress-meta"><span id="progressLabel">Pergunta 1 de 8</span><span id="progressPct">0%</span></div>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+</div>
+
+<main class="wrap">
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="hero">
+      <span class="eyebrow"><i></i> Avaliação gratuita</span>
+      <h1>Parar de fumar não é falta de <span class="hl">força de vontade.</span><br>É falta de <em>método pro seu perfil.</em></h1>
+      <p class="lead">Responda <strong>9 perguntas rápidas</strong> e descubra seu <strong>nível de dependência</strong>, seus <strong>gatilhos reais</strong> e o <strong>plano de 21 dias</strong> montado pra você — sem remédio e sem depender de motivação todo dia.</p>
+    </div>
+
+    <div class="hero-card">
+      <ul class="checklist">
+        <li><span class="check">✓</span> Seu diagnóstico: por que as tentativas anteriores não funcionaram</li>
+        <li><span class="check">✓</span> Quanto dinheiro você está perdendo por mês — e quanto volta pro seu bolso</li>
+        <li><span class="check">✓</span> Seu plano dia a dia: o que fazer na fissura, no café, no estresse e após as refeições</li>
+      </ul>
+      <button class="cta" id="startBtn">Começar minha avaliação →</button>
+      <p class="micro">Sem cadastro pra responder. Seu resultado aparece na hora, nesta página.</p>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat"><b>21 dias</b><span>Programa completo</span></div>
+      <div class="stat"><b>9 perguntas</b><span>Diagnóstico rápido</span></div>
+      <div class="stat"><b>Dia a dia</b><span>Passo a passo guiado</span></div>
+    </div>
+
+    <div class="how">
+      <h3>Como funciona o método dos 21 dias</h3>
+      <p>Não é “pare de uma vez e se vire”. É uma progressão pensada pro corpo e pro hábito:</p>
+      <div class="how-grid">
+        <div class="how-item"><b>01</b><span><strong>Dias 1–7:</strong> quebrar os gatilhos e atravessar a fase mais difícil com estratégia</span></div>
+        <div class="how-item"><b>02</b><span><strong>Dias 8–14:</strong> substituir o ritual do cigarro e controlar a fissura quando ela aparecer</span></div>
+        <div class="how-item"><b>03</b><span><strong>Dias 15–21:</strong> consolidar a nova rotina e blindar contra a recaída</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="quiz-card" id="quizCard" aria-live="polite">
+    <div id="quizContent"></div>
+    <div class="quiz-nav">
+      <button class="btn-back" id="backBtn">← Voltar</button>
+      <button class="btn-next hidden" id="nextBtn">Continuar →</button>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section class="quiz-card analysis" id="analysisCard">
+    <div class="spinner" aria-hidden="true"></div>
+    <h2>Montando seu plano…</h2>
+    <p style="color:var(--muted);margin:0">Cruzando suas respostas com o método dos 21 dias.</p>
+    <ul class="analysis-steps">
+      <li data-step="0"><span class="st-ico">•</span> Analisando seu nível de dependência</li>
+      <li data-step="1"><span class="st-ico">•</span> Mapeando seus gatilhos principais</li>
+      <li data-step="2"><span class="st-ico">•</span> Calculando quanto você vai economizar</li>
+      <li data-step="3"><span class="st-ico">•</span> Montando seu plano de 21 dias</li>
+    </ul>
+  </section>
+
+  <!-- RESULT -->
+  <section class="result" id="resultSection">
+    <div class="result-hero">
+      <span class="tag">Seu diagnóstico está pronto</span>
+      <h2 id="resultTitle">Seu plano de 21 dias foi montado pro seu perfil.</h2>
+      <p id="resultSummary"></p>
+      <div class="level-bar"><div class="level-fill" id="levelFill" style="width:50%"></div></div>
+      <div class="level-labels"><span>Leve</span><span>Moderada</span><span>Alta</span></div>
+    </div>
+
+    <div class="result-grid">
+      <div class="r-card"><b id="statCigs">—</b><span>Cigarros por mês</span><p id="statCigsNote"></p></div>
+      <div class="r-card"><b id="statMonth">—</b><span>Gasto estimado / mês*</span><p>Dinheiro que volta pra você todo mês sem cigarro.</p></div>
+      <div class="r-card"><b id="statYear">—</b><span>Economia em 1 ano*</span><p id="statYearNote"></p></div>
+    </div>
+    <p style="font-size:11.5px;color:var(--muted);margin-top:8px">*Estimativa com maço a R$ 12,00 (20 cigarros). O valor real varia por marca e cidade — a ordem de grandeza é essa.</p>
+
+    <div class="section">
+      <h3>Seus gatilhos mapeados</h3>
+      <p>É aqui que a maioria recai — não é na “vontade de fumar” em geral, é nesses momentos específicos. Seu plano ataca cada um deles:</p>
+      <div class="trigger-tags" id="triggerTags"></div>
+    </div>
+
+    <div class="section">
+      <h3>Seu plano de 21 dias, fase a fase</h3>
+      <p id="planIntro"></p>
+      <div class="timeline">
+        <div class="tl-item"><div class="tl-num"><div><b>1–7</b><span>dias</span></div></div><div><h4>Quebra de gatilhos e desintoxicação</h4><p>O passo a passo dos primeiros dias: o que fazer ao acordar, no café e na primeira fissura forte — a fase que decide tudo, guiada dia a dia pra você não ficar no escuro.</p></div></div>
+        <div class="tl-item"><div class="tl-num"><div><b>8–14</b><span>dias</span></div></div><div><h4>Substituição do ritual</h4><p>Você troca o ritual do cigarro por novas âncoras na rotina e aprende a atravessar estresse, pausa no trabalho e pós-refeição sem acender um.</p></div></div>
+        <div class="tl-item"><div class="tl-num"><div><b>15–21</b><span>dias</span></div></div><div><h4>Consolidação e blindagem</h4><p>A vontade já caiu drasticamente. Agora é consolidar: como lidar com bebida, convívio com quem fuma e o “só um cigarrinho” que derruba tanta gente no final.</p></div></div>
+      </div>
+    </div>
+
+    <div class="section" id="oferta">
+      <h3>Comece hoje o seu Dia 1</h3>
+      <p>Acesso imediato pelo celular, logo após a confirmação do pagamento. Escolha como quer começar:</p>
+      <div class="pricing">
+        <div class="price-card">
+          <h4>Básico</h4>
+          <p class="desc">O programa essencial pra parar em 21 dias.</p>
+          <div class="price"><small>R$</small> 29,90</div>
+          <div class="install">Pagamento único</div>
+          <ul>
+            <li>Programa completo 21 Dias para Parar de Fumar</li>
+            <li>Plano guiado dia a dia (Dias 1 a 21)</li>
+            <li>Estratégias para os momentos de fissura</li>
+            <li>Acesso imediato pelo celular</li>
+          </ul>
+          <a class="buy" href="https://pay.cakto.com.br/5cim3tb" target="_blank" rel="noopener">Começar com o Básico</a>
+        </div>
+        <div class="price-card featured">
+          <span class="badge-pop">Mais completo</span>
+          <h4>Completo</h4>
+          <p class="desc">O programa + o reforço total contra gatilhos e recaída.</p>
+          <div class="price"><small>R$</small> 40,00</div>
+          <div class="install">Ou Pix parcelado em até 4x</div>
+          <ul>
+            <li>Tudo do plano Básico</li>
+            <li>Conteúdo completo e aprofundado do método</li>
+            <li>Blindagem contra recaída e situações sociais</li>
+            <li>Pix parcelado em até 4x — começa pagando menos</li>
+            <li>Acesso imediato pelo celular</li>
+          </ul>
+          <a class="buy" href="https://pay.cakto.com.br/ekr32gv" target="_blank" rel="noopener">Quero o Completo →</a>
+        </div>
+      </div>
+
+      <div class="bump">
+        <div><b>🔥 No checkout: Superando os Gatilhos do Vício</b><p>Você pode adicionar esse complemento direto na tela de pagamento — é o reforço focado exatamente nos gatilhos que você marcou neste quiz.</p></div>
+        <div class="bump-price">+ R$ 9,90</div>
+      </div>
+
+      <div class="guarantee">
+        <div style="font-size:26px">🛡️</div>
+        <p><b>Comece pelo Dia 1, não pela perfeição.</b> Você não precisa “se sentir pronto” nem esperar segunda-feira. O plano foi desenhado pra quem já tentou antes: cada dia diz exatamente o que fazer — você só precisa seguir o próximo passo.</p>
+      </div>
+      <div style="text-align:center"><button class="restart" id="restartBtn">Refazer o quiz</button></div>
+    </div>
+
+    <div class="section">
+      <h3>Perguntas frequentes</h3>
+      <div class="faq" style="margin-top:14px">
+        <details><summary>Preciso tomar algum remédio ou usar adesivo?</summary><p>Não. O programa é comportamental: trabalha gatilhos, rotina e fissura com um plano dia a dia. Se você já usa algum acompanhamento médico, ele não substitui — siga a orientação do seu médico.</p></details>
+        <details><summary>Já tentei parar várias vezes. Por que agora seria diferente?</summary><p>Porque tentativa sem método depende de força de vontade — e ela acaba. Aqui você segue uma progressão de 21 dias com estratégia específica pra cada fase e pros seus gatilhos, que foram mapeados neste quiz.</p></details>
+        <details><summary>Quanto tempo por dia o programa toma?</summary><p>Poucos minutos por dia: você consulta o passo do dia e aplica as estratégias nos momentos que já fazem parte da sua rotina (acordar, café, refeições, pausas).</p></details>
+        <details><summary>Como recebo o acesso?</summary><p>Imediatamente após a confirmação do pagamento, pelo seu e-mail e direto no celular. No plano Completo, você pode parcelar no Pix em até 4x.</p></details>
+        <details><summary>E se eu tiver uma recaída no meio do caminho?</summary><p>O plano inclui a fase de consolidação e blindagem (Dias 15–21) justamente pro “só um cigarrinho”. E o complemento Superando os Gatilhos do Vício, disponível no checkout por R$ 9,90, aprofunda esse ponto.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer id="pageFooter">
+    <p><strong>21 Dias para Parar de Fumar</strong> — programa comportamental de apoio para abandonar o cigarro em 21 dias. Este conteúdo tem caráter educativo e não substitui orientação médica. Se você tem alguma condição de saúde, está grávida ou usa medicação, converse com seu médico antes de iniciar qualquer mudança. Resultados variam de pessoa para pessoa: o programa entrega o método e o passo a passo — a execução é individual.</p>
+    <p>Preços: Básico R$ 29,90 (pagamento único) • Completo R$ 40,00 (ou Pix parcelado em até 4x) • Complemento no checkout “Superando os Gatilhos do Vício” R$ 9,90. Pagamento processado pela Cakto.</p>
+  </footer>
+</main>
+
+<script>
+var QUESTIONS = [
+  { id:'tempo', label:'Sua história', title:'Há quanto tempo você fuma?', sub:'Isso ajuda a calibrar a intensidade do seu plano.', multi:false,
+    options:[
+      {t:'Menos de 1 ano', e:'🌱', score:1, mid:8},
+      {t:'De 1 a 5 anos', e:'📅', score:2, mid:12},
+      {t:'De 5 a 10 anos', e:'⏳', score:3, mid:16},
+      {t:'Mais de 10 anos', e:'🕰️', score:4, mid:20}
+    ]},
+  { id:'quantidade', label:'Seu consumo', title:'Quantos cigarros você fuma por dia?', sub:'Seja honesto — é esse número que define seu nível de dependência e sua economia.', multi:false,
+    options:[
+      {t:'1 a 5 por dia', e:'•', score:1, perDay:3},
+      {t:'6 a 10 por dia', e:'•', score:2, perDay:8},
+      {t:'11 a 20 por dia (cerca de 1 maço)', e:'•', score:3, perDay:15},
+      {t:'Mais de 20 por dia', e:'•', score:4, perDay:25}
+    ]},
+  { id:'primeiro', label:'Dependência', title:'Quando você acende o primeiro cigarro do dia?', sub:'Esse é um dos sinais mais fortes de dependência de nicotina.', multi:false,
+    options:[
+      {t:'Nos primeiros 5 minutos ao acordar', e:'⏰', score:4},
+      {t:'Entre 5 e 30 minutos', e:'⏰', score:3},
+      {t:'Entre 30 minutos e 1 hora', e:'⏰', score:2},
+      {t:'Depois de 1 hora (ou mais)', e:'⏰', score:1}
+    ]},
+  { id:'tentativas', label:'Suas tentativas', title:'Você já tentou parar antes?', sub:'Sem julgamento — cada tentativa ensina onde o plano precisa ser mais forte.', multi:false,
+    options:[
+      {t:'Nunca tentei de verdade', e:'1️⃣', score:1},
+      {t:'Tentei 1 vez', e:'2️⃣', score:2},
+      {t:'Tentei 2 ou 3 vezes', e:'3️⃣', score:3},
+      {t:'Tentei mais de 3 vezes', e:'🔁', score:3}
+    ]},
+  { id:'gatilhos', label:'Seus gatilhos', title:'O que mais te faz acender um cigarro?', sub:'Pode marcar mais de um. Seu plano vai atacar exatamente esses momentos.', multi:true,
+    options:[
+      {t:'Estresse e pressão', e:'😤'},
+      {t:'Ansiedade', e:'😰'},
+      {t:'Café ou bebida alcoólica', e:'☕'},
+      {t:'Depois das refeições', e:'🍽️'},
+      {t:'Pausa no trabalho / tédio', e:'💼'},
+      {t:'Estar com outras pessoas que fumam', e:'👥'}
+    ]},
+  { id:'sintomas', label:'Sem cigarro', title:'O que você sente quando fica algumas horas sem fumar?', sub:'Isso mostra como seu corpo reage — e o que os primeiros 7 dias precisam cobrir.', multi:false,
+    options:[
+      {t:'Irritação e ansiedade fortes', e:'⚡', score:3},
+      {t:'Dor de cabeça e falta de concentração', e:'🤯', score:2},
+      {t:'Uma vontade quase incontrolável', e:'🔥', score:4},
+      {t:'Quase nada — é mais hábito que necessidade', e:'🔄', score:1}
+    ]},
+  { id:'motivo', label:'Seu porquê', title:'Qual é o seu maior motivo pra parar agora?', sub:'É esse motivo que te segura nos dias difíceis. Escolha o mais forte.', multi:false,
+    options:[
+      {t:'Minha saúde — respiração, energia, futuro', e:'❤️'},
+      {t:'Minha família — filhos, parceiro(a), quem eu amo', e:'👨‍👩‍👧'},
+      {t:'Dinheiro — parar de queimar meu salário', e:'💰'},
+      {t:'Liberdade — não ser refém do cigarro', e:'🕊️'}
+    ]},
+  { id:'nome', label:'Quase lá', title:'Como posso te chamar?', sub:'Só pra personalizar seu resultado. Pode deixar em branco, se preferir.', type:'name', multi:false, options:[] },
+  { id:'compromisso', label:'Compromisso', title:'Pra fechar: onde você está hoje?', sub:'Sua resposta ajusta o tom do seu plano — sem certo ou errado.', multi:false,
+    options:[
+      {t:'Só estou curioso por enquanto', e:'👀', score:1},
+      {t:'Quero parar, mas tenho medo de falhar de novo', e:'😟', score:2},
+      {t:'Estou decidido — só preciso do passo a passo', e:'🎯', score:3},
+      {t:'Preciso parar urgente', e:'🚨', score:4}
+    ]}
+];
+
+var state = { step:0, answers:{}, multiSel:{} };
+var quizCard = document.getElementById('quizCard');
+var quizContent = document.getElementById('quizContent');
+var backBtn = document.getElementById('backBtn');
+var nextBtn = document.getElementById('nextBtn');
+var progressWrap = document.getElementById('progressWrap');
+var progressFill = document.getElementById('progressFill');
+var progressLabel = document.getElementById('progressLabel');
+var progressPct = document.getElementById('progressPct');
+var totalSteps = QUESTIONS.length;
+
+function fmtBRL(v){ return 'R$ ' + v.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,'.'); }
+
+function updateProgress(){
+  var pct = Math.round((state.step/totalSteps)*100);
+  progressFill.style.width = pct + '%';
+  progressPct.textContent = pct + '%';
+  progressLabel.textContent = 'Pergunta ' + Math.min(state.step+1,totalSteps) + ' de ' + totalSteps;
+}
+
+function renderStep(){
+  var q = QUESTIONS[state.step];
+  updateProgress();
+  nextBtn.classList.add('hidden');
+  var html = '<div class="q-label">'+q.label+'</div><h2 class="q-title">'+q.title+'</h2><p class="q-sub">'+q.sub+'</p>';
+  if(q.type === 'name'){
+    var val = state.answers.nome || '';
+    html += '<input class="name-input" id="nameInput" type="text" placeholder="Seu nome ou apelido" value="'+val.replace(/"/g,'&quot;')+'" autocomplete="given-name" maxlength="40">';
+    html += '<p class="micro" style="text-align:left;margin-top:10px">Usado só pra mostrar seu nome no resultado, nesta página.</p>';
+    nextBtn.classList.remove('hidden');
+    nextBtn.textContent = 'Continuar →';
+  } else if(q.multi){
+    html += '<div class="options" role="group">';
+    q.options.forEach(function(opt,i){
+      var sel = state.multiSel[q.id] && state.multiSel[q.id].indexOf(i) > -1;
+      html += '<button type="button" class="option'+(sel?' selected':'')+'" data-idx="'+i+'"><span class="dot">'+(sel?'✓':'')+'</span><span class="emoji">'+opt.e+'</span><span>'+opt.t+'</span></button>';
+    });
+    html += '</div>';
+    nextBtn.classList.remove('hidden');
+    nextBtn.textContent = 'Continuar →';
+    nextBtn.disabled = !(state.multiSel[q.id] && state.multiSel[q.id].length>0);
+  } else {
+    html += '<div class="options" role="radiogroup">';
+    q.options.forEach(function(opt,i){
+      var sel = state.answers[q.id] === i;
+      html += '<button type="button" class="option'+(sel?' selected':'')+'" data-idx="'+i+'" role="radio" aria-checked="'+sel+'"><span class="dot"></span><span>'+opt.t+'</span></button>';
+    });
+    html += '</div>';
+  }
+  quizContent.innerHTML = html;
+
+  if(q.type === 'name'){
+    var inp = document.getElementById('nameInput');
+    inp.addEventListener('input', function(){ state.answers.nome = inp.value.trim(); });
+    inp.addEventListener('keydown', function(e){ if(e.key==='Enter'){ e.preventDefault(); goNext(); } });
+    setTimeout(function(){ try{ inp.focus({preventScroll:true}); }catch(err){} }, 60);
+  }
+
+  var opts = quizContent.querySelectorAll('.option');
+  opts.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var idx = parseInt(btn.getAttribute('data-idx'),10);
+      if(q.multi){
+        if(!state.multiSel[q.id]) state.multiSel[q.id]=[];
+        var arr = state.multiSel[q.id];
+        var pos = arr.indexOf(idx);
+        if(pos>-1){ arr.splice(pos,1); } else { arr.push(idx); }
+        renderStep();
+      } else {
+        state.answers[q.id] = idx;
+        renderStep();
+        setTimeout(goNext, 220);
+      }
+    });
+  });
+  backBtn.style.visibility = state.step===0 ? 'hidden' : 'visible';
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function goNext(){
+  var q = QUESTIONS[state.step];
+  if(q.type==='name'){
+    var inp = document.getElementById('nameInput');
+    if(inp) state.answers.nome = inp.value.trim();
+  }
+  if(q.multi && !(state.multiSel[q.id] && state.multiSel[q.id].length>0)) return;
+  if(state.step < totalSteps-1){ state.step++; renderStep(); }
+  else { showAnalysis(); }
+}
+
+function goBack(){
+  if(state.step>0){ state.step--; renderStep(); }
+  else {
+    quizCard.classList.remove('show');
+    progressWrap.classList.remove('show');
+    document.getElementById('intro').classList.remove('hidden');
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+}
+
+nextBtn.addEventListener('click', goNext);
+backBtn.addEventListener('click', goBack);
+
+document.getElementById('startBtn').addEventListener('click', function(){
+  document.getElementById('intro').classList.add('hidden');
+  progressWrap.classList.add('show');
+  quizCard.classList.add('show');
+  state.step = 0;
+  renderStep();
+});
+
+function getAnswer(qid){ var q = QUESTIONS.filter(function(x){return x.id===qid;})[0]; var idx = state.answers[qid]; if(idx===undefined||!q) return null; return q.options[idx]; }
+
+function showAnalysis(){
+  quizCard.classList.remove('show');
+  progressFill.style.width='100%'; progressPct.textContent='100%'; progressLabel.textContent='Analisando suas respostas';
+  var card = document.getElementById('analysisCard');
+  card.classList.add('show');
+  window.scrollTo({top:0, behavior:'smooth'});
+  var items = card.querySelectorAll('.analysis-steps li');
+  items.forEach(function(li){ li.classList.remove('done'); li.querySelector('.st-ico').textContent='•'; });
+  var i=0;
+  function tick(){
+    if(i>0){ items[i-1].classList.add('done'); items[i-1].querySelector('.st-ico').textContent='✓'; }
+    if(i>=items.length){ setTimeout(showResult, 450); return; }
+    i++; setTimeout(tick, 620);
+  }
+  setTimeout(tick, 350);
+}
+
+function showResult(){
+  document.getElementById('analysisCard').classList.remove('show');
+  progressWrap.classList.remove('show');
+
+  var tempo = getAnswer('tempo'), qtd = getAnswer('quantidade'), prim = getAnswer('primeiro'),
+      tent = getAnswer('tentativas'), sint = getAnswer('sintomas'), comp = getAnswer('compromisso'),
+      motivo = getAnswer('motivo');
+  var score = (tempo?tempo.score:2)+(qtd?qtd.score:2)+(prim?prim.score:2)+(sint? sint.score:2);
+  var level, levelPct;
+  if(score<=7){ level='leve'; levelPct=28; }
+  else if(score<=11){ level='moderada'; levelPct=58; }
+  else { level='alta'; levelPct=88; }
+
+  var perDay = qtd ? qtd.perDay : 10;
+  var cigsMonth = perDay*30;
+  var packPrice = 12, perCig = packPrice/20;
+  var monthCost = cigsMonth*perCig;
+  var yearCost = monthCost*12;
+
+  var nome = (state.answers.nome||'').split(' ')[0];
+  var titleEl = document.getElementById('resultTitle');
+  titleEl.textContent = nome ? (nome + ', seu plano de 21 dias foi montado pro seu perfil.') : 'Seu plano de 21 dias foi montado pro seu perfil.';
+
+  var gq0 = QUESTIONS.filter(function(x){return x.id==='gatilhos';})[0];
+  var sel0 = (state.multiSel['gatilhos'] && state.multiSel['gatilhos'].length>0) ? state.multiSel['gatilhos'] : [0];
+  var triggerSentence;
+  if(sel0.length === 1){
+    triggerSentence = ' Seu gatilho principal é ' + gq0.options[sel0[0]].t.toLowerCase() + ' — e é exatamente esse momento que o seu plano ataca primeiro.';
+  } else {
+    triggerSentence = ' O que te segura não é um gatilho só — é a combinação dos ' + sel0.length + ' momentos que você marcou abaixo.';
+  }
+  var motivoTxt = motivo ? motivo.t.split('—')[0].trim().toLowerCase() : 'sua decisão de parar';
+  var tentTxt = (tent && state.answers.tentativas>=2) ? ' Você já tentou parar antes — e isso não é fracasso: é sinal de que faltava método, não vontade.' : '';
+  document.getElementById('resultSummary').textContent =
+    'Sua dependência hoje é ' + level + ' (' + perDay + ' cigarros/dia em média).' + triggerSentence + tentTxt + ' Seu maior motor é ' + motivoTxt + ', e é nele que o plano se apoia nos dias difíceis.';
+  document.getElementById('levelFill').style.width = levelPct + '%';
+
+  document.getElementById('statCigs').textContent = cigsMonth.toLocaleString('pt-BR');
+  document.getElementById('statCigsNote').textContent = 'São ' + (perDay*21) + ' cigarros evitados só nos 21 dias do programa.';
+  document.getElementById('statMonth').textContent = fmtBRL(monthCost);
+  document.getElementById('statYear').textContent = fmtBRL(yearCost);
+  document.getElementById('statYearNote').textContent = 'Em 21 dias sem fumar: ' + fmtBRL(perDay*21*perCig) + ' de volta no bolso.';
+
+  var gq = QUESTIONS.filter(function(x){return x.id==='gatilhos';})[0];
+  var selIdx = state.multiSel['gatilhos'] || [];
+  var tags = document.getElementById('triggerTags');
+  tags.innerHTML = '';
+  if(selIdx.length===0){ selIdx=[0]; }
+  selIdx.forEach(function(i){
+    var s=document.createElement('span'); s.textContent = gq.options[i].e + ' ' + gq.options[i].t; tags.appendChild(s);
+  });
+
+  document.getElementById('planIntro').textContent =
+    'Com dependência ' + level + ', forçar uma parada seca sem estratégia é o caminho mais comum pra recaída. Por isso seu plano é progressivo: primeiro os seus gatilhos (' + selIdx.map(function(i){return gq.options[i].t.toLowerCase();}).join(', ') + '), depois a consolidação.';
+
+  var res = document.getElementById('resultSection');
+  res.classList.add('show');
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+document.querySelectorAll('.buy').forEach(function(a){
+  a.addEventListener('click', function(){
+    if(window.fbq){ fbq('track', 'InitiateCheckout'); }
+  });
+});
+
+document.getElementById('restartBtn').addEventListener('click', function(){
+  state = { step:0, answers:{}, multiSel:{} };
+  document.getElementById('resultSection').classList.remove('show');
+  document.getElementById('intro').classList.remove('hidden');
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+</script>
+</body>
+</html>
